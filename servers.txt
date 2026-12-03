@@ -1,0 +1,4 @@
+# One server per line: user@host  (or an alias from your ssh config)
+# Lines starting with # are ignored.
+raptor
+# root@10.0.0.5
